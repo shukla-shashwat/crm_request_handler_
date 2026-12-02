@@ -2,7 +2,7 @@ import requests
 
 from agent.llm import load_cloudflare_auth_token
 
-ACCOUNT_ID = "0c989af88df001d684982068a2f71173"
+ACCOUNT_ID = "xyz"  # Replace with your Cloudflare account ID
 AUTH_TOKEN = load_cloudflare_auth_token()
 
 if not AUTH_TOKEN:
